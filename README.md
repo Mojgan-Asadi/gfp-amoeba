@@ -3,13 +3,12 @@
 AMOEBA force-field parameters for the anionic GFP chromophore (HBDI-) and for the
 solvents used in the simulations of:
 
-> [Authors]. *Global versus local electric fields in the condensed phase: an extended
-> Stark effect formalism applied to Green Fluorescent Protein.* [Journal], [year]. [DOI]
+> J. M. Kirsh, M. Asadi, C.-Y. Lin, S. Mukherjee, S. D. E. Fried, C. Chen, C. Fang, Y. Mao, S. G. Boxer. Development and application of a vibrational Stark effect framework incorporating local electric fields and molecular polarization. Manuscript in preparation. 
 
 The files are in Tinker format. Figure S2 of the Supporting Information shows the two
 chromophore models with the atom numbers used here.
 
-## Contents
+Two folders hold the simulation inputs and scripts: GFPuv_6LR7_HID148/ (GFPuv, PDB 6LR7) and Dronpa2_6NQJ/ (Dronpa2, PDB 6NQJ). Each has its own README.
 
 ```
 parameters/
